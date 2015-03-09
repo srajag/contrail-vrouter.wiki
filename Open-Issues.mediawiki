@@ -1,4 +1,5 @@
-=Open vRouter/DPDK Issues=
+The list of open vRouter/DPDK issues.
+
 ==Loss of first packet in flow==
 ===Steps to reproduce:===
 # Start VM1 and VM2 on a different compute nodes.
