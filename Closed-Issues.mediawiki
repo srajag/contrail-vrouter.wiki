@@ -1,6 +1,6 @@
 The list of closed/fixed vRouter/DPDK issues after the Initial Commit to Master.
 
-==Implemented 4-core CPU affinity==
+==Implemented 4-core CPU support==
 https://github.com/srajag/contrail-vrouter/pull/19
 https://github.com/srajag/contrail-fabric-utils/pull/4
 ==Implemented packet drop reasons==
