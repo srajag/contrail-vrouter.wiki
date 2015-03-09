@@ -1,4 +1,4 @@
-The list of closed or fixed issues after the Initial Commit to Master.
+The list of closed/fixed vRouter/DPDK issues after the Initial Commit to Master.
 
 ==Implemented 4-core CPU affinity==
 https://github.com/srajag/contrail-vrouter/pull/19
