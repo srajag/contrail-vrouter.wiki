@@ -1,0 +1,28 @@
+The list of closed or fixed issues after the Initial Commit to Master.
+
+==Implemented 4-core CPU affinity==
+https://github.com/srajag/contrail-vrouter/pull/19
+https://github.com/srajag/contrail-fabric-utils/pull/4
+==Implemented packet drop reasons==
+https://github.com/srajag/contrail-vrouter/commit/7226c0bfbbf0636dd6c68e27bbb476c7d4f7e127
+==Fixed rte_ring enqueue functions==
+https://github.com/srajag/contrail-vrouter/commit/9c293b5d3c26935e978c1c62b707f7eb42b97f5c
+==Fixed the VMs have no connectivity issue==
+https://github.com/srajag/contrail-vrouter/commit/794285340346a21f348328449ffd2906e3c789ac
+==Fixed usock race==
+https://github.com/srajag/contrail-vrouter/commit/fca368810086bf4e320438e8e9bf5a604e0f5fa4
+==Fixed first packet lost issue==
+https://github.com/srajag/contrail-vrouter/commit/4f9d70a9ca476985965d9d82a0ef15437251a0e3
+==Fixed too many pkt0 wakeups==
+https://github.com/srajag/contrail-vrouter/commit/f74c2d1ba9eeed3897a3290ced629aa4c666566b
+==Fixed vRouter/DPDK exit crash==
+https://github.com/srajag/contrail-vrouter/commit/ce63bb048446665ca6dad3d54a96b28e3296acbe
+==Fixed dpdk_packet_socket_init() for sparsed core masks==
+https://github.com/srajag/contrail-vrouter/commit/e84984635d48cd2ccb711c7ce30f8e2d0032c07b
+==Implemneted retry connect function==
+https://github.com/srajag/contrail-vrouter/commit/68f4814dbda68077771622e310d4daefc1d6c5c9
+==Fixed vifdump utility==
+https://github.com/srajag/contrail-vrouter/commit/2dcde5eefb59894e65ea253d3abe5e4d69a3d1c4
+==All sockets moved to /var/run/vrouter==
+https://github.com/srajag/contrail-vrouter/commit/98af4a5ca29ed1db44781beff6d6ea6ee1bf6bca
+https://github.com/srajag/contrail-controller/commit/d5fb8701148f70ea68393c91a2b00c91091104c9
