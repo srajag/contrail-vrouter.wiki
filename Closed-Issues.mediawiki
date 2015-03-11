@@ -26,3 +26,7 @@ https://github.com/srajag/contrail-vrouter/commit/2dcde5eefb59894e65ea253d3abe5e
 ==All sockets moved to /var/run/vrouter==
 https://github.com/srajag/contrail-vrouter/commit/98af4a5ca29ed1db44781beff6d6ea6ee1bf6bca
 https://github.com/srajag/contrail-controller/commit/d5fb8701148f70ea68393c91a2b00c91091104c9
+==VM Restart Failure==
+https://github.com/srajag/contrail-vrouter/commit/134eab556c4e45f33865a4f3b0aa8c98a68ee4a9
+==Agent Startup Failure:==
+Disappeared after the latest changes to the Agent.
