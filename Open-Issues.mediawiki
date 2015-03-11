@@ -54,7 +54,7 @@ When there is no enough CPU cores, the NetLink and pkt0 threads is blended into 
 
 There is might be an error in dpdk_lcore_service_loop() or usocket logic.
 
-==Compute Node Crashes at 40 Instances Launch==
+==FIXED? Compute Node Crashes at 40 Instances Launch==
 ===Steps to reproduce:===
 Launch 40 new instances.
 ===Expected behavior:===
