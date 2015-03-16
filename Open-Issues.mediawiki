@@ -33,20 +33,6 @@ Yet sometimes the packets still get lost.
 ===Actual behavior:===
 # TX counter is significantly lower RX counter.
 
-
-==Uvhost Socket Deletion==
-===Steps to reproduce:===
-# Spawn new VM.
-# Terminate the VM.
-===Expected behavior:===
-# A new uvhost socket appears in /var/run/vrouter
-# The socket disappears at VM termination.
-===Actual behavior:===
-# After the termination, the socket is still in /var/run/vrouter
-===Description:===
-Unlink the file on vif --del.
-
-
 ==Checksums==
 ===Steps to reproduce:===
 There are no checksum-related bugs noted yet, but IMO the packet will be dropped by GW due to invalid/no checksum.
