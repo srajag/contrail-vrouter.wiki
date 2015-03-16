@@ -1,5 +1,7 @@
 The list of closed/fixed vRouter/DPDK issues after the Initial Commit to Master.
 
+==Uvhost Socket Deletion==
+https://github.com/srajag/contrail-vrouter/commit/5a87673d1b43d92eb4ab9147f6ba73b7df8ad9c5
 ==Implemented 4-core CPU support==
 https://github.com/srajag/contrail-vrouter/pull/19
 https://github.com/srajag/contrail-fabric-utils/pull/4
