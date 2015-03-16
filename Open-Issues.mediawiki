@@ -1,5 +1,28 @@
 The list of open vRouter/DPDK issues.
 
+==vRouter/DPDK does not exit when one of the service threads is terminated==
+===Steps to reproduce:===
+# Init a error in on of the service threads
+===Expected behavior:===
+# Either the vRouter/DPDK must restart on error
+# or service thread must restart on error
+===Actual behavior:===
+# Service thread does not restart but exits
+# vRouter/DPDK process does not restart either
+===Description:===
+Set the stop flag at the end of each service threads.
+
+
+==Error initing usock read: cannot allocate mbuf==
+===Steps to reproduce:===
+# Leave the cluster up and running for a while with few VMs running
+===Actual behavior:===
+# vRouter log message: VROUTER: Error initing usock read: cannot allocate mbuf
+# Able to spawn new VMs, but they do not get IPs
+===Description:===
+Most probably the pkt0 interface is not working.
+
+
 ==mmap failure for medium flavor and up==
 ===Steps to reproduce:===
 # Start a VM with medium flavor.
