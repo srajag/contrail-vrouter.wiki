@@ -74,7 +74,7 @@ When there is no enough CPU cores, the NetLink and pkt0 threads is blended into 
 
 There is might be an error in dpdk_lcore_service_loop() or usocket logic.
 
-==FIXED? Compute Node Crashes at 40 Instances Launch==
+==Compute Node Crashes at 40 Instances Launch==
 ===Steps to reproduce:===
 Launch 40 new instances.
 ===Expected behavior:===
@@ -84,6 +84,9 @@ Launch 40 new instances.
 # qemu soft lockup - CPU#5 stuck for 22s!
 ===Description:===
 May be related to other issues.
+Error log on control node:
+2015-03-18 17:30:24.051 8021 ERROR nova.scheduler.filter_scheduler [req-15002784-bb4e-4425-850d-fee7df74217f 51c556450b7546d281df2277e1f231ca 77f8d723da6d43c8a7911de54953df5a] [instance: c1156a25-cc64-4a4d-af5a-57bb6345cee8] Error from last host: l5.contrail.semihalf.com (node l5.contrail.semihalf.com): [u'Traceback (most recent call last):\n', u'  File "/usr/lib/python2.7/dist-packages/nova/compute/manager.py", line 1308, in _build_instance\n    set_access_ip=set_access_ip)\n', u'  File "/usr/lib/python2.7/dist-packages/nova/compute/manager.py", line 396, in decorated_function\n    return function(self, context, *args, **kwargs)\n', u'  File "/usr/lib/python2.7/dist-packages/nova/compute/manager.py", line 1720, in _spawn\n    LOG.exception(_(\'Instance failed to spawn\'), instance=instance)\n', u'  File "/usr/lib/python2.7/dist-packages/nova/openstack/common/excutils.py", line 68, in __exit__\n    six.reraise(self.type_, self.value, self.tb)\n', u'  File "/usr/lib/python2.7/dist-packages/nova/compute/manager.py", line 1717, in _spawn\n    block_device_info)\n', u'  File "/usr/lib/python2.7/dist-packages/nova/virt/libvirt/driver.py", line 2268, in spawn\n    block_device_info)\n', u'  File "/usr/lib/python2.7/dist-packages/nova/virt/libvirt/driver.py", line 3682, in _create_domain_and_network\n    power_on=power_on)\n', u'  File "/usr/lib/python2.7/dist-packages/nova/virt/libvirt/driver.py", line 3585, in _create_domain\n    domain.XMLDesc(0))\n', u'  File "/usr/lib/python2.7/dist-packages/nova/openstack/common/excutils.py", line 68, in __exit__\n    six.reraise(self.type_, self.value, self.tb)\n', u'  File "/usr/lib/python2.7/dist-packages/nova/virt/libvirt/driver.py", line 3580, in _create_domain\n    domain.createWithFlags(launch_flags)\n', u'  File "/usr/lib/python2.7/dist-packages/eventlet/tpool.py", line 179, in doit\n    result = proxy_call(self._autowrap, f, *args, **kwargs)\n', u'  File "/usr/lib/python2.7/dist-packages/eventlet/tpool.py", line 139, in proxy_call\n    rv = execute(f,*args,**kwargs)\n', u'  File "/usr/lib/python2.7/dist-packages/eventlet/tpool.py", line 77, in tworker\n    rv = meth(*args,**kwargs)\n', u'  File "/usr/lib/python2.7/dist-packages/libvirt.py", line 896, in createWithFlags\n    if ret == -1: raise libvirtError (\'virDomainCreateWithFlags() failed\', dom=self)\n', u'libvirtError: internal error: process exited while connecting to monitor: 2015-03-18T16:30:20.695444Z qemu-system-x86_64: -chardev socket,id=charnet0,path=/var/run/vrouter/uvh_vif_tap040135df-16: Failed to connect socket: No such file or directory\n\n']
+
 
 ==Other Issues==
 # VM get no host name after compute node reboot (to be confirmed).
