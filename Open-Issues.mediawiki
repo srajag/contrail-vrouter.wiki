@@ -12,17 +12,6 @@ The list of open vRouter/DPDK issues.
 ===Description:===
 Set the stop flag at the end of each service threads.
 
-
-==Error initing usock read: cannot allocate mbuf==
-===Steps to reproduce:===
-# Leave the cluster up and running for a while with few VMs running
-===Actual behavior:===
-# vRouter log message: VROUTER: Error initing usock read: cannot allocate mbuf
-# Able to spawn new VMs, but they do not get IPs
-===Description:===
-Most probably the pkt0 interface is not working.
-
-
 ==mmap failure for medium flavor and up==
 ===Steps to reproduce:===
 # Start a VM with medium flavor.
@@ -74,7 +63,7 @@ When there is no enough CPU cores, the NetLink and pkt0 threads is blended into 
 
 There is might be an error in dpdk_lcore_service_loop() or usocket logic.
 
-==Compute Node Crashes at 40 Instances Launch==
+==Fixed? Compute Node Crashes at 40 Instances Launch==
 ===Steps to reproduce:===
 Launch 40 new instances.
 ===Expected behavior:===
