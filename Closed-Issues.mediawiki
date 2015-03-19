@@ -1,5 +1,9 @@
 The list of closed/fixed vRouter/DPDK issues after the Initial Commit to Master.
 
+
+==Error initing usock read: cannot allocate mbuf==
+https://github.com/srajag/contrail-vrouter/commit/75e79ffac98429d92170ed00f1cea27c83b4ffc6
+https://github.com/srajag/contrail-vrouter/commit/98fe7508b46a4405951acdb9dff668a9583cb2c4
 ==Uvhost Socket Deletion==
 https://github.com/srajag/contrail-vrouter/commit/5a87673d1b43d92eb4ab9147f6ba73b7df8ad9c5
 ==Implemented 4-core CPU support==
