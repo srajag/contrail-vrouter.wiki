@@ -12,17 +12,6 @@ The list of open vRouter/DPDK issues.
 ===Description:===
 Set the stop flag at the end of each service threads.
 
-==mmap failure for medium flavor and up==
-===Steps to reproduce:===
-# Start a VM with medium flavor.
-===Expected behavior:===
-# VM starts and works
-===Actual behavior:===
-# VM starts, but get no IP. No  IP traffic is passing.
-# vRouter/DPDK says in log: UVHOST: mmap for size ... failed for FD ... on vhost client ...
-===Description:===
-Some time ago I checked all the flavors and they worked OK?
-
 ==Loss of first packet in flow==
 ===Steps to reproduce:===
 # Start VM1 and VM2 on a different compute nodes.
