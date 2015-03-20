@@ -1,6 +1,7 @@
 The list of closed/fixed vRouter/DPDK issues after the Initial Commit to Master.
 
-
+==mmap failure for medium flavor==
+The issue is fixed in Qemu 2.2.
 ==Error initing usock read: cannot allocate mbuf==
 https://github.com/srajag/contrail-vrouter/commit/75e79ffac98429d92170ed00f1cea27c83b4ffc6
 https://github.com/srajag/contrail-vrouter/commit/98fe7508b46a4405951acdb9dff668a9583cb2c4
