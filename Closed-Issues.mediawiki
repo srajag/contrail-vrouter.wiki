@@ -1,5 +1,7 @@
 The list of closed/fixed vRouter/DPDK issues after the Initial Commit to Master.
 
+==File Descriptors Leak==
+https://review.opencontrail.org/#/c/8575/
 ==mmap failure for medium flavor==
 The issue is fixed in Qemu 2.2.
 ==Error initing usock read: cannot allocate mbuf==
