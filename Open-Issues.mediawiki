@@ -1,15 +1,5 @@
 The list of open vRouter/DPDK issues.
 
-==File Descriptors Leak==
-===Steps to reproduce:===
-# boot/delete server in a loop
-===Expected behavior:===
-# Number of open file descriptors after each cycle should be the same
-===Actual behavior:===
-# The number of open descriptors is increasing
-===Description:===
-Things to check: usock, mmaps, kick/call file descriptors.
-
 ==vRouter/DPDK does not exit when one of the service threads is terminated==
 ===Steps to reproduce:===
 # Init a error in on of the service threads
