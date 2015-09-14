@@ -2,8 +2,8 @@
 This document describes steps necessary for provisioning an OpenStack cluster using the OpenContrail networking solution with an userspace DPDK vRouter implementation.
  
 ## Prerequisites
-1. One or more x86 servers running Ubuntu 12.04.
-1. A contrail-install-packages*.deb package for Ubuntu 12.04 with OpenStack Icehouse release included.
+1. One or more x86 servers running Ubuntu 12.04 or Ubuntu 14.04.2
+1. A contrail-install-packages*.deb package for Ubuntu 12.04/Ubuntu 14.04 with OpenStack Icehouse release included.
 
 ## Preparation of a testbed.py
 A `testbed.py` file describes a configuration of a cluster that is to be provisioned. It has a *Python* format and specifies all the options necessary for creation of the cluster.
@@ -41,6 +41,7 @@ Provisioning of a DPDK vRouter mode cluster does not differ from a regular one t
 
         # cd /opt/contrail/utils
         # fab install_pkg_all:~/contrail-install-packages_3.0-*~icehouse_all.deb
+        # fab upgrade_kernel_all
         # fab install_contrail
         # fab setup_interface
         # fab setup_all
